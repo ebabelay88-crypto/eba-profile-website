@@ -1,0 +1,765 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto',sans-serif;
+    text-transform: capitalize;
+    line-height: 1.5;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    background: #090f0f;
+   padding-left: 30rem;
+
+}
+header{
+    position: fixed;
+     top: 0;
+    left: 0;
+    bottom: 0;
+    background: #0f1818;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-flow: column;
+    padding: 5rem 2rem;
+    z-index: 1000;
+    width: 30rem;
+    text-align: center;
+    transition: 0.5s ease-in-out;
+}
+header .logo{
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: bolder;
+    text-decoration: none;
+
+}
+header .logo span{
+    color: #fa063b;
+    text-transform: uppercase;
+}
+header .navbar a{
+    display: block;
+    font-size: 2rem;
+    color: #fff;
+    margin: 2rem 0;
+    text-decoration: none;
+    transition: 0.5s;
+}
+header .navbar a:hover {
+    letter-spacing: .2rem;
+    color:#fa063b
+}
+header .sci a{
+    font-size: 2.5rem;
+    color: #fff;
+    margin: 0.7rem;
+}
+header .sci a:hover{
+    color: #fa063b;
+}
+#menu-bars{
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    color: #fff;
+    border-radius:.5rem;
+    padding: 1rem 1.5rem;
+    font-size: 4rem;
+    cursor: pointer;
+    display: none;
+    z-index: 1000; 
+}
+
+/*home start*/
+.home{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+.home .cover{
+    position: absolute;
+    top: 0;
+    right: 0; 
+    height: 100%;*
+    object-fit: cover;
+}
+.home .contentBx{
+    position:absolute;
+    top: 40%;
+   left: 16%;
+    text-align: center;
+}
+.home .contentBx p{
+    font-size: 2.5rem;
+    color: #fff;
+    
+}
+.home .contentBx h1{
+    font-size: 2.5rem;
+    color: #fff;
+    text-transform: uppercase;
+}
+.home .contentBx h1 span{
+    
+    color: #fa063b;
+    text-transform: uppercase;
+}
+
+.home .contentBx h4{
+    font-size: 2.5rem;
+    color: #fff;
+    
+}
+.home .contentBx h4 span{
+    
+    color: #fa063b;
+}
+.home .contentBx a{
+    display: inline-block;
+    padding: 10px 15px;
+    background: #fa063b;
+    margin-top: 20px;
+    color: #fff;
+    font-size: 1.8rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.home .contentBx a:hover{
+    letter-spacing: 2px;
+}
+/*about to start*/
+.about{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+
+}
+.about .contentBx{
+    width: 50%;
+    z-index: 1;
+    
+}
+.about .contentBx h2{
+    color: #fff;
+    font-size: 5rem;
+}
+.about .contentBx h4{
+    color: #fff;
+    font-size: 2.5rem;
+
+}
+.about .contentBx h4 span{
+    color: #fa063b;
+}
+.about .contentBx p{
+    font-size: 1.5rem;
+    color: #fff;
+    text-align: justify;
+}
+.about .contentBx .btn{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    
+    
+}
+.about .contentBx .btn .hire{
+     display: inline-block;
+    padding: 10px 15px;
+    background: #fa063b;
+    margin-top: 20px;
+    color: #fff;
+    font-size: 1.8rem;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.about .contentBx .btn .hire:hover{
+    letter-spacing: 2px;
+}
+.about .contentBx .btn .cv{
+     display: inline-block;
+    padding: 10px 15px;
+    border:1px solid #fa063b;
+   
+    margin-top: 20px;
+    color: #fff;
+    font-size: 1.8rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.about .contentBx .btn .cv:hover{
+    letter-spacing: 2px;
+}
+.about .contentBx .cardBx{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 20px;
+    
+ 
+
+}
+.about .contentBx .cardBx .card{
+    width: 50%;
+    padding: 15px 25px;
+    background: #0f1818;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.5s;
+   
+    
+
+}
+.about .contentBx .cardBx .card a{
+ color: #fa063b;
+ font-size: 3rem;
+
+}
+.about .contentBx .cardBx .card p{
+    color: #5d7474;
+}
+.about .contentBx .cardBx .card:hover{
+    border: 2px solid #fa063b;
+    background: none;
+}
+.imgBx{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+.about .imgBx img{
+    height: 600px;
+    width: 350px;
+    object-fit: cover;
+}
+
+
+/*about to end*/
+
+/*skill to start*/
+.skills{
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.skills h1{
+    color: #fff;
+    font-size: 3rem;
+
+}
+.skills h1 span{
+    color: #fa063b;
+}
+
+.skills .skillBx{
+ width: 100%;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
+.skills .skillBx .bar{
+    width: 100%;
+    margin: 20px 0;
+}
+.skills .skillBx .bar .info{
+    margin-bottom: 5px;
+
+}
+.skills .skillBx .bar .info span{
+    font-size: 17px;
+    font-weight: 500;
+    color: #fff;
+    opacity: 0;
+    animation: showtext 0.5 1s linear forwards;
+}
+@keyframes showtext{
+    100%{
+        opacity: 1;
+    }
+}
+.skills .skillBx .bar .progress-line{
+    position: relative;
+    height: 10px;
+    width: 100%;
+    background: #0f1818;
+    border-radius: 10px;
+    transform-origin: left;
+    transform: scaleX(0);
+    animation: animate 1s cubic-bezier(1,0,0.5,1) forwards;
+}
+@keyframes animate{
+    100%{
+        transform:scaleX(1);
+    }
+}
+.skills .skillBx .bar .progress-line span{
+    position: absolute;
+    height: 100%;
+    width: 80%;
+    border-radius: 10px;
+    background: #fa063b;
+     transform-origin: left;
+    transform: scaleX(0);
+    animation: animate 1s cubic-bezier(1,0,0.5,1) forwards;
+}
+.skills .skillBx .bar .progress-line.html span{
+    width: 90%;
+}
+.skills .skillBx .bar .progress-line.css span{
+    width: 60%;
+}
+.skills .skillBx .bar .progress-line.Jquery span{
+    width: 80%;
+}
+.skills .skillBx .bar .progress-line.figma span{
+    width: 90%;
+}
+.skills .skillBx .bar .progress-line.ps span{
+    width: 60%;
+}
+.skills .skillBx .bar .progress-line.db span{
+    width: 75%;
+}
+
+.skills .skillBx .bar .progress-line span::before{
+    position: absolute;
+    content: '';
+    right: 0;
+    top: -10px;
+    height: 0;
+    width: 0;
+    border: 7px solid transparent;
+    border-bottom-width: 0px;
+    border-right-width: 0px;
+    border-top-color: #fff;
+    opacity: 0;
+    animation: showtext2 0.5s 1.5s linear forwards;
+}
+.skills .skillBx .bar .progress-line span::after{
+    position: absolute;
+    content: '';
+    right: 0;
+    top: -28px;
+    color: #000;
+    font-size: 12px;
+    font-weight: 500;
+    background: #fff;
+    padding: 1px 9px;
+    border-radius: 3px;
+     opacity: 0;
+    animation: showtext2 0.5s 1.5s linear forwards;
+}
+@keyframes showtext2{
+    100%{
+        opacity: 1;
+    }
+}
+.skills .skillBx .bar .progress-line.html span::after{
+    content: '90%';
+}
+.skills .skillBx .bar .progress-line.css span::after{
+    content: '60%';
+}
+.skills .skillBx .bar .progress-line.Jquery span::after{
+    content: '80%';
+}
+.skills .skillBx .bar .progress-line.ps span::after{
+    content: '60%';
+}
+.skills .skillBx .bar .progress-line.figma span::after{
+    content: '60%';
+}
+.skills .skillBx .bar .progress-line.db span::after{
+    content: '75%';
+}
+
+ 
+/*skill to end*/
+/*services start*/
+.services{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.services h1{
+    color: #fff;
+    font-size: 3rem;
+}
+.services h1 span{
+    color: #fa063b;
+}
+.services .cardBx{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.services .cardBx .card{
+    position: relative;
+    width: 320px;
+    padding: 40px;
+    margin: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    overflow: hidden;
+}
+.services .cardBx .card::before{
+    position: absolute;
+    content: '';
+    left: calc(-100% + 4px);
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #fa063b;
+    z-index: 1;
+    transition: 0.5s ease-in-out;
+}
+.services .cardBx .card:hover::before{
+    left: 0;
+}
+.services .cardBx .card div {
+    position: relative;
+    z-index: 2;
+}
+.services .cardBx .card div span{
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #fff;
+    opacity: 0.2;
+    z-index: -1;
+}
+.services .cardBx .card div h2{
+    margin-bottom:10px;
+    font-size: 26px;
+    transition: 0.5s;
+    color: #fff;
+} 
+.services .cardBx .card div p{
+    font-size: 15px;
+    transition: 0.5;
+    color: #fff;
+}
+
+
+/*services end*/
+/*exprience start*/
+.experience{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.experience h1{
+    color: #fff;
+    font-size: 3rem;
+
+}
+.experience h1 span{
+    color: #fa063b;
+}
+.experience .container{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 30px;
+
+}
+.experience .container .box{
+    position: relative;
+    flex: 1 1  33rem;
+    border-left: .2rem solid #fa063b;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+}
+.experience .container .box::before{
+    position: absolute;
+    content: '';
+    top: 0;
+    left: -1rem;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    background: #fa063b;
+}
+.experience .container .box .content{
+    background: #0f1818;
+    padding: 1.5rem;
+    border-radius: .5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+.experience .container .box .content span{
+    color: #fff;
+    font-size: 1.7rem;
+    background: #fa063b;
+    border-radius: 50rem;
+    padding: .4rem 1rem;
+}
+.experience .container .box .content h3{
+    font-size: 2.5rem;
+    padding: .5rem 0;
+    color: #fff;
+}
+.experience .container .box .content p{
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+/*exprience end*/
+
+/*portfolio start*/
+.portfolio{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.portfolio h1{
+    color: #fff;
+    font-size: 3rem;
+
+}
+.portfolio h1 span{
+    color: #fa063b;
+}
+.portfolio .container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 20px;
+}
+.portfolio .container .box{
+    flex: 1 1 30rem;
+    height: 25rem;
+    position: relative;
+    overflow: hidden;
+    border-radius: .5rem;
+    border:1rem solid #0f1818;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+.portfolio .container .box img{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: .5rem;
+   z-index: 1;
+   transition: 0.5s ease-in-out;
+}
+.portfolio .container .box:hover img{
+z-index: 0;
+transform: scale(0.8) ;
+}
+.portfolio .container .box h3{
+    position: absolute;
+    bottom: .1rem;
+    left: 1rem;
+    font-size: 2.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    
+}
+.portfolio .container .box .icons{
+position: absolute;
+top: 1rem;
+right: 1rem;
+}
+.portfolio .container .box .icons a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4rem;
+    width: 4rem;
+    border-radius: .5rem;
+    background: #0f1818;
+    color: #fff;
+    font-size: 1.7rem;
+    line-height: 4rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+
+}
+.portfolio .container .box .icons a:hover{
+    background: #fa063b;
+}
+/*portfolio end*/
+/*contact s tart*/
+.contact{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+
+}
+.contact h1{
+    color: #fff;
+    font-size: 3rem;
+}
+.contact h1 span{
+    color: #fa063b;
+}
+.contact .contactBx{
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .contactBx .form{
+    width: 100%;
+    margin-right: 30px;
+
+}
+.contact .contactBx .form .inputBx{
+    margin: 10px 0;
+}
+.contact .contactBx .form .inputBx p{
+    color: #fff;
+    font-size: 1.5rem;
+}
+.contact .contactBx .form .inputBx input,
+.contact .contactBx .form .inputBx textarea{
+    border: 1px solid #fff;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    min-height: 15px;
+    font-size: 1.5rem;
+}
+.contact .contactBx .form .inputBx textarea{
+    height: 150px;
+}
+.contact .contactBx .form .inputBx input[type="submit"] {
+outline: none;
+border: none;
+background: #fa063b;
+color: #fff;
+width: 150px;
+font-size: 2rem;
+cursor: pointer;
+border-radius: 25px;
+letter-spacing: 2px;
+padding: 10px 25px;
+transition: 0.5s;
+
+}
+.contact .contactBx .form .inputBx input[type="submit"]:hover{
+    transform: scale(0.8);
+}
+.contact .map{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .map iframe{
+    width: 500px;
+    height: 400px;
+}
+
+/*contact end*/
+
+footer{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer p{
+    font-size: 2rem;
+    color: #fa063b;
+
+}
+
+
+@media(max-width: 991px) 
+{
+   html{
+    font-size: 55%;
+   }
+   body{
+    padding: 0;
+   }   
+   #menu-bars
+   {
+    display: initial;
+   }
+   header
+   {
+    left: -120%;
+
+   }
+   header.active
+   {
+    left: 0%;
+   }
+   .home .contentBx {
+  top: 58%;
+ }
+ .about{
+    margin: 50px 0;
+ }
+ .about .imgBx {
+    position: absolute;
+    top: 0;
+    right: 0;
+ }
+ .about .contentBx {
+    width: 100%;
+    z-index: 1;
+ }
+ .contact .contactBx{
+    flex-direction: column;
+    padding: 30px;
+    margin: 0px;
+ }
+ .contact .map{
+    margin-top: 10px;
+ }
+.contact .map iframe{
+    width: 100%;
+    
+}
+}
+@media(max-width: 450px) {
+   html{
+    font-size: 50%;
+   }
+   header{
+    width: 100%;
+   }
+}
